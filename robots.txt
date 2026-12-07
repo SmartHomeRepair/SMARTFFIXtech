@@ -1,4 +1,4 @@
-# SMART FIX - appliance repair in Palakkad
+# SMART FIX TECH - appliance repair in Palakkad
 # Deploy this file at the root of the domain.
 
 User-agent: *
