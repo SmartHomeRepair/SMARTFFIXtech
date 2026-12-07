@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMARTFFIX | AC, Fridge &amp; Washing Machine Repair in Palakkad</title>
+<meta name="description" content="Same-day doorstep repair for AC, refrigerator and washing machine in Palakkad. Upfront quote, genuine parts and a 90-day service warranty. Book on WhatsApp.">
+<meta name="theme-color" content="#050A14">
+<!-- Content inferred from SMARTFFIX brand + Palakkad service details. Contact number supplied by owner. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "SMARTFFIX",
+  "description": "Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala.",
+  "telephone": "+91-6282371768",
+  "areaServed": "Palakkad, Kerala",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Palakkad",
+    "addressRegion": "Kerala",
+    "addressCountry": "IN"
+  }
+}
+</script>
+<style>
+/* ============================================================
+   SMARTFFIX · 3D interactive landing page
+   Dark navy base · sky-blue + orange accents
+   Type: Sora (display) + Inter (body)
+   ============================================================ */
+
+:root {
+  --bg: #050A14;
+  --bg-2: #0A1424;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-2: rgba(255, 255, 255, 0.07);
+  --line: rgba(148, 197, 255, 0.14);
+  --line-strong: rgba(148, 197, 255, 0.28);
+  --text: #F2F7FF;
+  --muted: rgba(214, 230, 255, 0.66);
+  --blue: #38BDF8;
+  --blue-deep: #0EA5E9;
+  --orange: #FB923C;
+  --orange-deep: #F97316;
+  --font-display: "Sora", "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Ambient background: glows + a fading 3D grid */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 600px at 85% 8%, rgba(56, 189, 248, 0.10), transparent 62%),
+    radial-gradient(700px 520px at 8% 88%, rgba(249, 115, 22, 0.08), transparent 62%),
+    var(--bg);
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(148, 197, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 197, 255, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 25%, transparent 72%);
+  mask-image: radial-gradient(ellipse at center, #000 25%, transparent 72%);
+}
+
+.container { width: 100%; max-width: 1200px; margin: 0 auto; }
+
+/* ---------- Scroll progress ---------- */
+.progress-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  z-index: 200;
+  background: linear-gradient(90deg, var(--blue), var(--orange));
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+/* ---------- Navigation ---------- */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 32px;
+  border-bottom: 1px solid transparent;
+  transition: background 0.35s ease, border-color 0.35s ease, padding 0.35s ease;
+}
+.nav.scrolled {
+  background: rgba(5, 10, 20, 0.78);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-color: var(--line);
+  padding: 13px 32px;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: 0.04em;
+}
+.logo-mark {
+  width: 30px; height: 30px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: #04121F;
+  background: linear-gradient(135deg, var(--blue), var(--orange));
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.45);
+  transform: rotate(-6deg);
+}
+.nav-links { display: flex; gap: 30px; }
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover { color: var(--text); }
+.nav-cta {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  transition: border-color 0.25s ease, background 0.25s ease;
+  white-space: nowrap;
+}
+.nav-cta:hover { border-color: var(--blue); background: rgba(56, 189, 248, 0.1); }
+
+/* ---------- Shared type ---------- */
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; }
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 20px;
+}
+.pulse-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 0 0 rgba(251, 146, 60, 0.5);
+  animation: pulse 2.4s ease-out infinite;
+}
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(251, 146, 60, 0.45); }
+  70%  { box-shadow: 0 0 0 10px rgba(251, 146, 60, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(251, 146, 60, 0); }
+}
+
+h2 {
+  font-size: clamp(34px, 4.2vw, 54px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.section-head { max-width: 720px; margin-bottom: 60px; }
+.section-sub {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+/* ---------- Buttons ---------- */
+.btn-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 30px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  color: #04121F;
+  text-decoration: none;
+  background: linear-gradient(135deg, var(--blue) 0%, var(--blue-deep) 100%);
+  box-shadow: 0 12px 40px rgba(56, 189, 248, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: box-shadow 0.3s ease, filter 0.3s ease;
+}
+.btn-primary:hover { filter: brightness(1.08); box-shadow: 0 16px 50px rgba(56, 189, 248, 0.45); }
+.btn-primary .arrow { transition: transform 0.25s ease; }
+.btn-primary:hover .arrow { transform: translateX(4px); }
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 28px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+.btn-ghost:hover { border-color: var(--blue); background: rgba(56, 189, 248, 0.08); }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 150px 24px 110px;
+  overflow: hidden;
+}
+.hero-glow {
+  position: absolute;
+  top: 18%; left: -12%;
+  width: 560px; height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.14), transparent 65%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+.hero .container {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+.hero h1 {
+  font-size: clamp(42px, 5.6vw, 74px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+.grad {
+  background: linear-gradient(110deg, var(--blue) 10%, var(--orange) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.hero .subtitle {
+  margin-top: 24px;
+  max-width: 520px;
+  color: var(--muted);
+  font-size: 17.5px;
+  line-height: 1.72;
+}
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+.trust-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+.trust-chips span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.trust-chips span::before {
+  content: "✓";
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 11px;
+}
+
+/* ---------- 3D hero scene ---------- */
+.hero-scene {
+  position: relative;
+  height: 540px;
+  perspective: 1200px;
+}
+.scene-back, .scene-mid {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+}
+.orb-blue {
+  width: 330px; height: 330px;
+  top: 4%; right: 4%;
+  background: rgba(56, 189, 248, 0.22);
+}
+.orb-orange {
+  width: 240px; height: 240px;
+  bottom: 2%; left: 6%;
+  background: rgba(249, 115, 22, 0.16);
+}
+.orbit-ring {
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 480px; height: 480px;
+  margin: -240px 0 0 -240px;
+  border-radius: 50%;
+  border: 1px dashed rgba(148, 197, 255, 0.18);
+  transform: rotateX(68deg);
+  pointer-events: none;
+}
+.ring-b {
+  width: 640px; height: 640px;
+  margin: -320px 0 0 -320px;
+  border-color: rgba(251, 146, 60, 0.14);
+  transform: rotateX(72deg) rotateZ(30deg);
+}
+.float-wrap { position: absolute; transform-style: preserve-3d; }
+.wrap-ac     { top: 5%;  left: 0;    width: 62%; }
+.wrap-fridge { top: 32%; right: 0;   width: 45%; }
+.wrap-washer { bottom: 3%; left: 16%; width: 54%; }
+
+.float-card {
+  position: relative;
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.03) 55%);
+  border: 1px solid rgba(148, 197, 255, 0.22);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.card-ac     { animation: floatA 9s ease-in-out infinite; }
+.card-fridge { animation: floatB 11s ease-in-out infinite; }
+.card-washer { animation: floatC 10s ease-in-out infinite; }
+
+@keyframes floatA {
+  0%, 100% { transform: rotate(-7deg) rotateY(8deg) translateY(0); }
+  50%      { transform: rotate(-6deg) rotateY(8deg) translateY(-16px); }
+}
+@keyframes floatB {
+  0%, 100% { transform: rotate(5deg) rotateY(-8deg) translateY(0); }
+  50%      { transform: rotate(6deg) rotateY(-8deg) translateY(-12px); }
+}
+@keyframes floatC {
+  0%, 100% { transform: rotate(-2deg) translateY(0); }
+  50%      { transform: rotate(-1deg) translateY(-14px); }
+}
+
+.fc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  transform: translateZ(30px);
+}
+.fc-icon { width: 44px; height: 44px; color: var(--blue); }
+.wrap-fridge .fc-icon { color: #7DD3FC; }
+.wrap-washer .fc-icon { color: var(--orange); }
+.fc-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(5, 10, 20, 0.35);
+}
+.fc-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  transform: translateZ(22px);
+}
+.fc-sub {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+  transform: translateZ(14px);
+}
+.scene-floor {
+  position: absolute;
+  left: 8%; right: 8%;
+  bottom: -6%;
+  height: 120px;
+  background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.16), transparent 70%);
+  filter: blur(22px);
+  pointer-events: none;
+}
+
+/* ---------- Scroll indicator ---------- */
+.scroll-down {
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.mouse {
+  width: 24px; height: 38px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  padding-top: 7px;
+}
+.wheel {
+  width: 4px; height: 8px;
+  border-radius: 4px;
+  background: var(--blue);
+  animation: wheel 2s ease-in-out infinite;
+}
+@keyframes wheel {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50%      { transform: translateY(9px); opacity: 0.2; }
+}
+.chev { animation: bounce 2s ease-in-out infinite; }
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(8px); }
+}
+
+/* ---------- Ticker ---------- */
+.ticker {
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 17px 0;
+  background: rgba(10, 20, 36, 0.5);
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+}
+.ticker-group {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  padding-right: 42px;
+}
+.ticker-group span {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.ticker-group .sep { color: var(--orange); letter-spacing: 0; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* ---------- Sections ---------- */
+.features, .services, .process { position: relative; padding: 120px 24px; }
+
+/* ---------- Features ---------- */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.feature-card {
+  position: relative;
+  padding: 34px 30px;
+  border-radius: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transform-style: preserve-3d;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.feature-card:hover {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+}
+.fc-ico {
+  width: 52px; height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  color: var(--blue);
+  background: rgba(56, 189, 248, 0.10);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+.feature-card h3 { font-size: 20px; margin-bottom: 10px; }
+.feature-card p { color: var(--muted); font-size: 15px; line-height: 1.65; }
+
+/* ---------- Services ---------- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  perspective: 1000px;
+}
+.service-card {
+  position: relative;
+  padding: 36px 30px;
+  border-radius: 24px;
+  background: linear-gradient(170deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--line);
+  transform-style: preserve-3d;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+.service-card:hover { border-color: rgba(56, 189, 248, 0.4); }
+.service-card.warm:hover { border-color: rgba(251, 146, 60, 0.45); }
+.sc-glow {
+  position: absolute;
+  top: -110px; right: -110px;
+  width: 280px; height: 280px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.16), transparent 70%);
+}
+.service-card.warm .sc-glow { background: radial-gradient(circle, rgba(249, 115, 22, 0.16), transparent 70%); }
+.sc-icon {
+  width: 56px; height: 56px;
+  color: var(--blue);
+  margin-bottom: 24px;
+  transform: translateZ(30px);
+}
+.service-card.warm .sc-icon { color: var(--orange); }
+.service-card h3 { font-size: 24px; margin-bottom: 8px; transform: translateZ(24px); }
+.sc-sub { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+.service-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.service-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.service-card li::before {
+  content: "";
+  flex: none;
+  width: 6px; height: 6px;
+  margin-top: 7px;
+  border-radius: 2px;
+  background: var(--blue);
+  transform: rotate(45deg);
+}
+.service-card.warm li::before { background: var(--orange); }
+.sc-link {
+  display: inline-flex;
+  gap: 8px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease, gap 0.2s ease;
+}
+.sc-link:hover { color: var(--blue); gap: 12px; }
+.service-card.warm .sc-link:hover { color: var(--orange); }
+
+/* ---------- Process ---------- */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.step {
+  position: relative;
+  padding: 30px 26px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.step-num {
+  display: block;
+  margin-bottom: 18px;
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(56, 189, 248, 0.55);
+}
+.step h3 { font-size: 18px; margin-bottom: 10px; }
+.step p { color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+
+/* ---------- Lead / closing CTA ---------- */
+.closing-cta {
+  position: relative;
+  padding: 130px 24px 110px;
+  overflow: hidden;
+}
+.closing-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(800px 500px at 72% 28%, rgba(56, 189, 248, 0.12), transparent 65%),
+    radial-gradient(600px 420px at 16% 82%, rgba(249, 115, 22, 0.08), transparent 65%);
+}
+.lead-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+.lead-copy h2 { max-width: 460px; }
+.lead-copy > p:not(.eyebrow) {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 16.5px;
+  line-height: 1.7;
+  max-width: 440px;
+}
+.contact-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 34px;
+  max-width: 420px;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 18px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+a.contact-item:hover { border-color: var(--line-strong); transform: translateY(-2px); }
+.ci-icon {
+  flex: none;
+  width: 42px; height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--blue);
+  background: rgba(56, 189, 248, 0.10);
+}
+.ci-label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ci-value { display: block; margin-top: 2px; font-size: 15.5px; font-weight: 600; }
+
+.lead-form {
+  padding: 34px;
+  border-radius: 24px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--line-strong);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.45);
+}
+.form-row { margin-bottom: 18px; }
+.form-row label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.form-row .opt { color: var(--muted); font-weight: 400; }
+input, select, textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(4, 10, 20, 0.6);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
+}
+input::placeholder, textarea::placeholder { color: rgba(214, 230, 255, 0.35); }
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2338BDF8' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+select option { background: #0A1424; color: var(--text); }
+textarea { resize: vertical; min-height: 92px; }
+.btn-submit { width: 100%; justify-content: center; margin-top: 6px; }
+.form-note {
+  margin-top: 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+  text-align: center;
+}
+.form-note.error { color: #FCA5A5; }
+.form-note.success { color: #86EFAC; }
+
+/* ---------- Footer ---------- */
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 70px 24px 30px;
+  background: rgba(4, 8, 16, 0.6);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 50px;
+}
+.footer-brand p {
+  margin-top: 16px;
+  max-width: 340px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+.footer h4 {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.footer ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.footer a { color: var(--muted); text-decoration: none; font-size: 14.5px; transition: color 0.2s ease; }
+.footer a:hover { color: var(--blue); }
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ---------- Floating WhatsApp ---------- */
+.wa-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 90;
+  width: 58px; height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  box-shadow: 0 12px 34px rgba(34, 197, 94, 0.42);
+  transition: transform 0.25s ease;
+}
+.wa-float:hover { transform: scale(1.08); }
+.wa-float::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(34, 197, 94, 0.55);
+  animation: waPulse 2.6s ease-out infinite;
+}
+@keyframes waPulse {
+  0%   { transform: scale(1); opacity: 0.9; }
+  70%  { transform: scale(1.45); opacity: 0; }
+  100% { transform: scale(1.45); opacity: 0; }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .nav { padding: 14px 20px; }
+  .nav-links { display: none; }
+  .hero { padding-top: 130px; }
+  .hero .container { grid-template-columns: 1fr; gap: 30px; }
+  .hero-copy { max-width: 640px; }
+  .hero-scene { height: 440px; order: 2; }
+  .wrap-ac { width: 56%; }
+  .wrap-fridge { width: 40%; }
+  .wrap-washer { width: 48%; left: 26%; }
+  .orbit-ring { width: 400px; height: 400px; margin: -200px 0 0 -200px; }
+  .ring-b { width: 520px; height: 520px; margin: -260px 0 0 -260px; }
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); }
+  .lead-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .scroll-down { display: none; }
+}
+
+@media (max-width: 580px) {
+  .hero { padding: 120px 18px 80px; min-height: auto; }
+  .hero h1 { font-size: 42px; }
+  .hero .subtitle { font-size: 16px; }
+  .hero-scene { height: 380px; }
+  .wrap-ac { top: 2%; width: 62%; }
+  .wrap-fridge { top: 34%; width: 44%; }
+  .wrap-washer { bottom: 0; left: 12%; width: 54%; }
+  .float-card { padding: 15px 16px; border-radius: 16px; }
+  .fc-icon { width: 34px; height: 34px; }
+  .fc-title { font-size: 13px; }
+  .fc-sub { font-size: 10.5px; }
+  .features, .services, .process { padding: 84px 18px; }
+  .closing-cta { padding: 90px 18px 80px; }
+  .features-grid, .process-grid { grid-template-columns: 1fr; }
+  .feature-card { padding: 28px 24px; }
+  .service-card { padding: 30px 24px; }
+  .lead-form { padding: 24px 20px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .section-head { margin-bottom: 40px; }
+  .wa-float { width: 52px; height: 52px; right: 16px; bottom: 16px; }
+}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">
+    <span class="logo-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+    </span>
+    SMARTFFIX
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#why">Why us</a>
+    <a href="#process">Process</a>
+  </nav>
+  <a class="nav-cta" href="#book">Book a repair</a>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span>Doorstep appliance repair · Palakkad</p>
+        <h1>Your AC, fridge &amp; washing machine, <span class="grad">fixed right</span> the first time.</h1>
+        <p class="subtitle">Trained technicians at your door across Palakkad. Upfront quote before work starts, genuine parts, and a 90-day service warranty.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn-primary magnetic">Book a repair <span class="arrow">→</span></a>
+          <a href="https://wa.me/916282371768" class="btn-ghost" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+        <div class="trust-chips">
+          <span>Same-day visits</span>
+          <span>90-day warranty</span>
+          <span>Upfront pricing</span>
+        </div>
+      </div>
+
+      <div class="hero-scene" aria-hidden="true">
+        <div class="scene-back">
+          <div class="orb orb-blue"></div>
+          <div class="orb orb-orange"></div>
+          <div class="orbit-ring ring-a"></div>
+          <div class="orbit-ring ring-b"></div>
+        </div>
+        <div class="scene-mid">
+          <div class="float-wrap wrap-ac">
+            <div class="float-card card-ac">
+              <div class="fc-head">
+                <svg class="fc-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="14" width="52" height="24" rx="6"/>
+                  <path d="M12 30h40"/>
+                  <path d="M15 23h8M28 23h8M41 23h8"/>
+                  <circle cx="52" cy="20" r="1.6" fill="currentColor" stroke="none"/>
+                  <path d="M17 46c0 5-3 6-3 10"/>
+                  <path d="M32 46c0 5-3 6-3 10"/>
+                  <path d="M47 46c0 5-3 6-3 10"/>
+                </svg>
+                <span class="fc-tag">AC</span>
+              </div>
+              <p class="fc-title">AC repair</p>
+              <p class="fc-sub">Gas refill · service · install</p>
+            </div>
+          </div>
+          <div class="float-wrap wrap-fridge">
+            <div class="float-card card-fridge">
+              <div class="fc-head">
+                <svg class="fc-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="17" y="5" width="30" height="54" rx="6"/>
+                  <path d="M17 25h30"/>
+                  <path d="M23 12v8M23 32v10"/>
+                </svg>
+                <span class="fc-tag">Fridge</span>
+              </div>
+              <p class="fc-title">Refrigerator repair</p>
+              <p class="fc-sub">Cooling · gas · compressor</p>
+            </div>
+          </div>
+          <div class="float-wrap wrap-washer">
+            <div class="float-card card-washer">
+              <div class="fc-head">
+                <svg class="fc-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="11" y="6" width="42" height="52" rx="7"/>
+                  <circle cx="32" cy="37" r="13"/>
+                  <circle cx="32" cy="37" r="6.5" opacity=".55"/>
+                  <path d="M19 15h7"/>
+                  <circle cx="45" cy="15" r="2.2"/>
+                </svg>
+                <span class="fc-tag">Washer</span>
+              </div>
+              <p class="fc-title">Washing machine repair</p>
+              <p class="fc-sub">Drainage · drum · PCB</p>
+            </div>
+          </div>
+        </div>
+        <div class="scene-floor"></div>
+      </div>
+    </div>
+
+    <a class="scroll-down" href="#services" aria-label="Scroll to services">
+      <span class="mouse"><span class="wheel"></span></span>
+      <svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ================= TICKER ================= -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>AC repair</span><span class="sep">✦</span>
+        <span>Refrigerator repair</span><span class="sep">✦</span>
+        <span>Washing machine repair</span><span class="sep">✦</span>
+        <span>Gas refill</span><span class="sep">✦</span>
+        <span>Installation</span><span class="sep">✦</span>
+        <span>Deep cleaning</span><span class="sep">✦</span>
+        <span>Genuine parts</span><span class="sep">✦</span>
+        <span>90-day warranty</span><span class="sep">✦</span>
+      </div>
+      <div class="ticker-group">
+        <span>AC repair</span><span class="sep">✦</span>
+        <span>Refrigerator repair</span><span class="sep">✦</span>
+        <span>Washing machine repair</span><span class="sep">✦</span>
+        <span>Gas refill</span><span class="sep">✦</span>
+        <span>Installation</span><span class="sep">✦</span>
+        <span>Deep cleaning</span><span class="sep">✦</span>
+        <span>Genuine parts</span><span class="sep">✦</span>
+        <span>90-day warranty</span><span class="sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="features" id="why">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Why SMARTFFIX</p>
+        <h2 class="reveal">Repairs that actually hold.</h2>
+        <p class="section-sub reveal">Most appliance repairs fail twice: once when they break, again when a rushed fix gives up. We diagnose properly, quote honestly, and stand behind the work.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="fc-ico">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+          </div>
+          <h3>Quote before we start</h3>
+          <p>We diagnose first and give you a firm price. No surprise bills when the job is done.</p>
+        </article>
+        <article class="feature-card">
+          <div class="fc-ico">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Genuine spare parts</h3>
+          <p>OEM-grade parts backed by the manufacturer's warranty, fitted by trained technicians.</p>
+        </article>
+        <article class="feature-card">
+          <div class="fc-ico">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10"/><path d="M20.49 15a9 9 0 0 1-14.85 3.36L1 14"/></svg>
+          </div>
+          <h3>90-day repair warranty</h3>
+          <p>If the same fault returns within 90 days, we fix it again with no service charge.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">What we fix</p>
+        <h2 class="reveal">Three appliances. One team.</h2>
+        <p class="section-sub reveal">AC, refrigerator and washing machine repair at your doorstep across Palakkad town and nearby areas.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card" data-tilt>
+          <div class="sc-glow"></div>
+          <svg class="sc-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="14" width="52" height="24" rx="6"/>
+            <path d="M12 30h40"/>
+            <path d="M15 23h8M28 23h8M41 23h8"/>
+            <circle cx="52" cy="20" r="1.6" fill="currentColor" stroke="none"/>
+            <path d="M17 46c0 5-3 6-3 10"/>
+            <path d="M32 46c0 5-3 6-3 10"/>
+            <path d="M47 46c0 5-3 6-3 10"/>
+          </svg>
+          <h3>AC repair</h3>
+          <p class="sc-sub">Split, window &amp; cassette units</p>
+          <ul>
+            <li>Gas refill &amp; leak fix</li>
+            <li>Deep clean &amp; service</li>
+            <li>Installation &amp; uninstall</li>
+            <li>Cooling or noise problems</li>
+          </ul>
+          <a class="sc-link" href="#book">Book AC repair →</a>
+        </article>
+
+        <article class="service-card warm" data-tilt>
+          <div class="sc-glow"></div>
+          <svg class="sc-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="17" y="5" width="30" height="54" rx="6"/>
+            <path d="M17 25h30"/>
+            <path d="M23 12v8M23 32v10"/>
+          </svg>
+          <h3>Refrigerator repair</h3>
+          <p class="sc-sub">Single &amp; double door</p>
+          <ul>
+            <li>Not cooling / freezer issues</li>
+            <li>Gas charging &amp; compressor</li>
+            <li>PCB &amp; thermostat faults</li>
+            <li>Door seal replacement</li>
+          </ul>
+          <a class="sc-link" href="#book">Book fridge repair →</a>
+        </article>
+
+        <article class="service-card" data-tilt>
+          <div class="sc-glow"></div>
+          <svg class="sc-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="11" y="6" width="42" height="52" rx="7"/>
+            <circle cx="32" cy="37" r="13"/>
+            <circle cx="32" cy="37" r="6.5" opacity=".55"/>
+            <path d="M19 15h7"/>
+            <circle cx="45" cy="15" r="2.2"/>
+          </svg>
+          <h3>Washing machine repair</h3>
+          <p class="sc-sub">Front-load &amp; top-load</p>
+          <ul>
+            <li>Drainage &amp; spin faults</li>
+            <li>Drum &amp; motor repair</li>
+            <li>PCB &amp; sensor issues</li>
+            <li>Installation &amp; demo</li>
+          </ul>
+          <a class="sc-link" href="#book">Book washer repair →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">How it works</p>
+        <h2 class="reveal">From broken to fixed in four steps.</h2>
+        <p class="section-sub reveal">Simple, transparent and on your schedule.</p>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>Book in 30 seconds</h3>
+          <p>Call, WhatsApp, or send the form below with your appliance and issue.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>Doorstep diagnosis</h3>
+          <p>A technician checks the appliance at your home and confirms the fault.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>Approve the quote</h3>
+          <p>You get a clear price before any work starts. No work without your yes.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h3>Repair + warranty</h3>
+          <p>Genuine parts, a tested fix, and a 90-day service warranty on the repair.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LEAD FORM / CLOSING CTA ================= -->
+  <section class="closing-cta" id="book">
+    <div class="container lead-grid">
+      <div class="lead-copy">
+        <p class="eyebrow">Book a repair</p>
+        <h2>Ready in <span class="grad">30 seconds.</span></h2>
+        <p>Tell us what's broken and we'll confirm your visit on WhatsApp. Same-day slots available across Palakkad.</p>
+        <div class="contact-stack">
+          <a class="contact-item" href="tel:+916282371768">
+            <span class="ci-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <span><span class="ci-label">Call us</span><span class="ci-value">+91 62823 71768</span></span>
+          </a>
+          <a class="contact-item" href="https://wa.me/916282371768" target="_blank" rel="noopener">
+            <span class="ci-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <span><span class="ci-label">WhatsApp</span><span class="ci-value">Chat with us now</span></span>
+          </a>
+          <div class="contact-item">
+            <span class="ci-icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span><span class="ci-label">Service area</span><span class="ci-value">Palakkad town &amp; nearby</span></span>
+          </div>
+        </div>
+      </div>
+
+      <form class="lead-form" id="lead-form" novalidate>
+        <div class="form-row">
+          <label for="lf-name">Your name</label>
+          <input id="lf-name" name="name" type="text" autocomplete="name" placeholder="e.g. Anoop" required>
+        </div>
+        <div class="form-row">
+          <label for="lf-phone">Phone number</label>
+          <input id="lf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" maxlength="10" required>
+        </div>
+        <div class="form-row">
+          <label for="lf-appliance">Appliance</label>
+          <select id="lf-appliance" name="appliance">
+            <option>Air conditioner</option>
+            <option>Refrigerator</option>
+            <option>Washing machine</option>
+            <option>Other appliance</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="lf-issue">What's the problem? <span class="opt">(optional)</span></label>
+          <textarea id="lf-issue" name="issue" rows="3" placeholder="e.g. AC not cooling, fridge making noise..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-submit magnetic">Send on WhatsApp →</button>
+        <p class="form-note" id="form-status" role="status">No spam. This opens WhatsApp with your details filled in.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+        </span>
+        SMARTFFIX
+      </a>
+      <p>Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala. Upfront quote, genuine parts, 90-day service warranty.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">AC repair</a></li>
+        <li><a href="#services">Refrigerator repair</a></li>
+        <li><a href="#services">Washing machine repair</a></li>
+        <li><a href="#book">Book a repair</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+916282371768">+91 62823 71768</a></li>
+        <li><a href="https://wa.me/916282371768" target="_blank" rel="noopener">WhatsApp us</a></li>
+        <li><a href="#book">Palakkad, Kerala</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>© 2026 SMARTFFIX · Appliance repair in Palakkad</span>
+    <span>Made for homes that run on working appliances.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/916282371768" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script>
+const WHATSAPP_NUMBER = "916282371768";
+const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+gsap.registerPlugin(ScrollTrigger);
+
+/* ---------- Initial states FIRST: prevents FOUC ---------- */
+gsap.set(".eyebrow, .hero h1, .hero .subtitle, .hero-cta, .trust-chips, .scroll-down", { opacity: 0, y: 30 });
+gsap.set(".feature-card", { opacity: 0, y: 55, rotateX: 18 });
+gsap.set(".service-card", { opacity: 0, y: 60, rotateY: -12 });
+gsap.set(".step", { opacity: 0, y: 40 });
+gsap.set(".reveal", { opacity: 0, y: 36 });
+gsap.set(".lead-copy, .lead-form", { opacity: 0, y: 44 });
+gsap.set(".progress-bar", { scaleX: 0 });
+
+if (prefersReduced) {
+  gsap.set(".eyebrow, .hero h1, .hero .subtitle, .hero-cta, .trust-chips, .scroll-down, .feature-card, .service-card, .step, .reveal, .lead-copy, .lead-form", {
+    opacity: 1, y: 0, rotateX: 0, rotateY: 0
+  });
+} else {
+
+  /* ---------- Hero entrance ---------- */
+  const heroTl = gsap.timeline({ defaults: { ease: "power3.out" }, delay: 0.15 });
+  heroTl
+    .to(".eyebrow", { opacity: 1, y: 0, duration: 0.6 })
+    .to(".hero h1", { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+    .to(".hero .subtitle", { opacity: 1, y: 0, duration: 0.6 }, "-=0.5")
+    .to(".hero-cta", { opacity: 1, y: 0, duration: 0.5 }, "-=0.35")
+    .to(".trust-chips", { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
+    .to(".scroll-down", { opacity: 1, y: 0, duration: 0.4 }, "-=0.2");
+
+  gsap.from(".float-wrap", { opacity: 0, scale: 0.85, y: 40, duration: 1.1, stagger: 0.15, ease: "power3.out", delay: 0.35 });
+
+  /* ---------- Mouse parallax (3D depth layers) ---------- */
+  const hero = document.querySelector(".hero");
+  hero.addEventListener("mousemove", (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 2;
+    const y = (e.clientY / window.innerHeight - 0.5) * 2;
+    gsap.to(".scene-back", { x: x * 45, y: y * 22, duration: 0.8, ease: "power2.out" });
+    gsap.to(".scene-mid", { x: x * 22, y: y * 11, duration: 0.8, ease: "power2.out" });
+    gsap.to(".hero-copy", { x: x * 8, y: y * 5, duration: 0.8, ease: "power2.out" });
+  });
+
+  /* ---------- Scroll progress bar ---------- */
+  gsap.to(".progress-bar", {
+    scaleX: 1,
+    ease: "none",
+    scrollTrigger: { scrub: 0.4, start: 0, end: "max" }
+  });
+
+  /* ---------- Scroll-linked hero drift ---------- */
+  gsap.to(".wrap-ac", { yPercent: -26, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
+  gsap.to(".wrap-fridge", { yPercent: -12, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
+  gsap.to(".wrap-washer", { yPercent: -34, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
+  gsap.to(".orbit-ring", { opacity: 0.25, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 } });
+
+  /* ---------- Scroll-triggered reveals ---------- */
+  ScrollTrigger.batch(".feature-card", {
+    start: "top 82%",
+    onEnter: (batch) => gsap.to(batch, { opacity: 1, y: 0, rotateX: 0, duration: 0.8, stagger: 0.11, ease: "power2.out" })
+  });
+
+  ScrollTrigger.batch(".service-card", {
+    start: "top 82%",
+    onEnter: (batch) => gsap.to(batch, { opacity: 1, y: 0, rotateY: 0, duration: 0.9, stagger: 0.12, ease: "power2.out" })
+  });
+
+  ScrollTrigger.batch(".step", {
+    start: "top 85%",
+    onEnter: (batch) => gsap.to(batch, { opacity: 1, y: 0, duration: 0.7, stagger: 0.1, ease: "power2.out" })
+  });
+
+  ScrollTrigger.batch(".reveal", {
+    start: "top 86%",
+    onEnter: (batch) => gsap.to(batch, { opacity: 1, y: 0, duration: 0.7, stagger: 0.08, ease: "power2.out" })
+  });
+
+  ScrollTrigger.create({
+    trigger: "#book",
+    start: "top 72%",
+    once: true,
+    onEnter: () => gsap.to([".lead-copy", ".lead-form"], { opacity: 1, y: 0, duration: 0.8, stagger: 0.14, ease: "power3.out" })
+  });
+
+  /* ---------- 3D tilt cards ---------- */
+  document.querySelectorAll("[data-tilt]").forEach((card) => {
+    card.addEventListener("mousemove", (e) => {
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - 0.5;
+      const py = (e.clientY - r.top) / r.height - 0.5;
+      gsap.to(card, { rotateY: px * 10, rotateX: -py * 10, transformPerspective: 900, duration: 0.45, ease: "power2.out" });
+    });
+    card.addEventListener("mouseleave", () => {
+      gsap.to(card, { rotateX: 0, rotateY: 0, duration: 0.7, ease: "power3.out" });
+    });
+  });
+
+  /* ---------- Magnetic buttons ---------- */
+  document.querySelectorAll(".magnetic").forEach((btn) => {
+    btn.addEventListener("mousemove", (e) => {
+      const r = btn.getBoundingClientRect();
+      gsap.to(btn, {
+        x: (e.clientX - r.left - r.width / 2) * 0.18,
+        y: (e.clientY - r.top - r.height / 2) * 0.25,
+        duration: 0.4,
+        ease: "power2.out"
+      });
+    });
+    btn.addEventListener("mouseleave", () => {
+      gsap.to(btn, { x: 0, y: 0, duration: 0.6, ease: "elastic.out(1, 0.4)" });
+    });
+  });
+}
+
+/* ---------- Nav background on scroll ---------- */
+const nav = document.getElementById("nav");
+const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 24);
+window.addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+/* ---------- Lead form → WhatsApp ---------- */
+const form = document.getElementById("lead-form");
+const statusEl = document.getElementById("form-status");
+const phoneInput = document.getElementById("lf-phone");
+
+phoneInput.addEventListener("input", (e) => {
+  e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+});
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = document.getElementById("lf-name").value.trim();
+  const phone = phoneInput.value.replace(/\D/g, "");
+  const appliance = document.getElementById("lf-appliance").value;
+  const issue = document.getElementById("lf-issue").value.trim();
+
+  if (!name) {
+    statusEl.textContent = "Please enter your name.";
+    statusEl.className = "form-note error";
+    return;
+  }
+  if (!/^[6-9]\d{9}$/.test(phone)) {
+    statusEl.textContent = "Please enter a valid 10-digit mobile number.";
+    statusEl.className = "form-note error";
+    return;
+  }
+
+  const lines = [
+    "Hi SMARTFFIX! I'd like to book a repair.",
+    "",
+    "Name: " + name,
+    "Phone: +91 " + phone,
+    "Appliance: " + appliance
+  ];
+  if (issue) lines.push("Issue: " + issue);
+
+  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+  window.open(url, "_blank", "noopener");
+  statusEl.textContent = "Opening WhatsApp with your details…";
+  statusEl.className = "form-note success";
+});
+</script>
+</body>
+</html>
