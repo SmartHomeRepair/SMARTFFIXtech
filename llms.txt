@@ -14,4 +14,4 @@ Note: llms.txt is an optional community convention. Google Search states it neit
 
 ## Pages
 
-- [Appliance repair landing page](./smartffix-appliance-repair.html): 3D interactive landing page for AC, fridge and washing machine repair lead capture in Palakkad.
+- [Appliance repair landing page](https://smartfixtech.in/): 3D interactive landing page for AC, fridge and washing machine repair lead capture in Palakkad.
