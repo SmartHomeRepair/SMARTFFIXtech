@@ -1,0 +1,32 @@
+# SMARTFFIX - appliance repair in Palakkad
+# Deploy this file at the root of the domain.
+
+User-agent: *
+Allow: /
+
+# --- AI search crawlers: these decide citation in AI answers ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# --- Training crawlers: allowed by default (public marketing content) ---
+# Keep, allow or block on licensing preference - it does not affect AI search citability.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /

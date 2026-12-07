@@ -1,0 +1,17 @@
+# SMARTFFIX
+
+> Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala. Upfront quote, genuine parts and a 90-day service warranty. Call or WhatsApp +91 62823 71768.
+
+Note: llms.txt is an optional community convention. Google Search states it neither helps nor hurts visibility; some non-Google AI systems may read it.
+
+## Key facts
+
+- Services: AC repair (split, window, cassette), refrigerator repair (single/double door), washing machine repair (front/top load)
+- Service area: Palakkad town and nearby areas, Kerala, India
+- Contact: +91 62823 71768 (call/WhatsApp)
+- Warranty: 90-day service warranty on repairs; spare parts carry the manufacturer's warranty
+- Booking: phone, WhatsApp, or the lead form on the landing page
+
+## Pages
+
+- [Appliance repair landing page](./smartffix-appliance-repair.html): 3D interactive landing page for AC, fridge and washing machine repair lead capture in Palakkad.

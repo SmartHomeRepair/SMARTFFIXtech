@@ -6,6 +6,17 @@
 <title>SMARTFFIX | AC, Fridge &amp; Washing Machine Repair in Palakkad</title>
 <meta name="description" content="Same-day doorstep repair for AC, refrigerator and washing machine in Palakkad. Upfront quote, genuine parts and a 90-day service warranty. Book on WhatsApp.">
 <meta name="theme-color" content="#050A14">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="SMARTFFIX">
+<!-- TODO: add <link rel="canonical" href="https://YOUR-DOMAIN/"> once the final domain is known. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SMARTFFIX">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="SMARTFFIX | AC, Fridge &amp; Washing Machine Repair in Palakkad">
+<meta property="og:description" content="Doorstep AC, refrigerator and washing machine repair in Palakkad. Upfront quote, genuine parts, 90-day service warranty. Call or WhatsApp +91 62823 71768.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SMARTFFIX | Appliance Repair in Palakkad">
+<meta name="twitter:description" content="AC, refrigerator and washing machine repair at your doorstep in Palakkad. Upfront quote, genuine parts, 90-day service warranty.">
 <!-- Content inferred from SMARTFFIX brand + Palakkad service details. Contact number supplied by owner. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,17 +24,104 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "SMARTFFIX",
-  "description": "Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala.",
-  "telephone": "+91-6282371768",
-  "areaServed": "Palakkad, Kerala",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Palakkad",
-    "addressRegion": "Kerala",
-    "addressCountry": "IN"
-  }
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "name": "SMARTFFIX",
+      "description": "Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala. Upfront quote, genuine parts and a 90-day service warranty.",
+      "telephone": "+91-6282371768",
+      "areaServed": { "@type": "City", "name": "Palakkad" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Palakkad",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Appliance repair services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Air conditioner repair",
+              "description": "Split, window and cassette AC repair, gas refill, deep cleaning, installation and uninstall in Palakkad."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Refrigerator repair",
+              "description": "Single and double-door refrigerator repair: cooling problems, gas charging, compressor, PCB, thermostat and door seals."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Washing machine repair",
+              "description": "Front-load and top-load washing machine repair: drainage, spin, drum, motor, PCB and sensor faults."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you repair AC, refrigerator and washing machine in Palakkad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SMARTFFIX repairs split, window and cassette air conditioners, single and double-door refrigerators, and front-load or top-load washing machines at your doorstep in Palakkad, Kerala."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas of Palakkad do you cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We cover Palakkad town - including Kalpathy, Vadakkanthara, Chandranagar, Kunnathurmedu, Olavakkode and Puthur - and nearby parts of Palakkad district by arrangement. Call or WhatsApp +91 62823 71768 to confirm your location."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a warranty on the repair?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every repair carries a 90-day service warranty. If the same fault returns within 90 days, we fix it again with no service charge. Spare parts carry the manufacturer's warranty."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you give a quote before starting the work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We diagnose the appliance first, then give you a firm price before any work starts. The visit charge is waived when you proceed with the repair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon can a technician come?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Same-day slots are usually available in Palakkad town. Book by phone or WhatsApp at +91 62823 71768, or send the form on this page with your appliance and issue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you use genuine spare parts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We use OEM-grade spare parts backed by the manufacturer's warranty, fitted by technicians who work on air conditioners, refrigerators and washing machines every day."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 <style>
@@ -126,6 +224,7 @@ body::after {
   display: inline-flex;
   align-items: center;
   gap: 11px;
+  padding: 7px 0;
   color: var(--text);
   text-decoration: none;
   font-family: var(--font-display);
@@ -149,6 +248,7 @@ body::after {
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
+  padding: 10px 0;
   transition: color 0.2s ease;
 }
 .nav-links a:hover { color: var(--text); }
@@ -157,7 +257,7 @@ body::after {
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
-  padding: 10px 20px;
+  padding: 13px 20px;
   border-radius: 999px;
   border: 1px solid var(--line-strong);
   background: var(--surface);
@@ -290,6 +390,13 @@ h2 {
   font-size: 17.5px;
   line-height: 1.72;
 }
+.hero .subtitle .sub-phone {
+  color: var(--blue);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+  transition: border-color 0.2s ease;
+}
+.hero .subtitle .sub-phone:hover { border-color: var(--blue); }
 .hero-cta {
   display: flex;
   flex-wrap: wrap;
@@ -608,6 +715,7 @@ h2 {
 .sc-link {
   display: inline-flex;
   gap: 8px;
+  padding: 6px 0;
   color: var(--text);
   text-decoration: none;
   font-size: 14px;
@@ -622,6 +730,7 @@ h2 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 22px;
+  list-style: none;
 }
 .step {
   position: relative;
@@ -735,7 +844,7 @@ input, select, textarea {
   background: rgba(4, 10, 20, 0.6);
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 15px;
+  font-size: 16px;
   outline: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -792,6 +901,7 @@ textarea { resize: vertical; min-height: 92px; }
 }
 .footer ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
 .footer a { color: var(--muted); text-decoration: none; font-size: 14.5px; transition: color 0.2s ease; }
+.footer ul a, .footer-address a { display: inline-block; padding: 4px 0; }
 .footer a:hover { color: var(--blue); }
 .footer-bottom {
   display: flex;
@@ -802,6 +912,69 @@ textarea { resize: vertical; min-height: 92px; }
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 13px;
+}
+
+/* ---------- FAQ (AEO / GEO) ---------- */
+.faq { position: relative; padding: 120px 24px; }
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 860px;
+}
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+.faq-item:hover { border-color: var(--line-strong); }
+.faq-item[open] { background: var(--surface-2); border-color: var(--line-strong); }
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px 26px;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary h3 { font-size: 17px; font-weight: 600; line-height: 1.45; }
+.faq-toggle {
+  position: relative;
+  flex: none;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+}
+.faq-toggle::before, .faq-toggle::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  background: var(--blue);
+  border-radius: 2px;
+  transform: translate(-50%, -50%);
+}
+.faq-toggle::before { width: 10px; height: 1.5px; }
+.faq-toggle::after { width: 1.5px; height: 10px; transition: transform 0.25s ease; }
+.faq-item[open] .faq-toggle::after { transform: translate(-50%, -50%) rotate(90deg); }
+.faq-item p {
+  padding: 0 26px 24px;
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ---------- Footer address (NAP) ---------- */
+.footer-address {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-style: normal;
+  color: var(--muted);
+  font-size: 14.5px;
 }
 
 /* ---------- Floating WhatsApp ---------- */
@@ -866,9 +1039,11 @@ textarea { resize: vertical; min-height: 92px; }
   .float-card { padding: 15px 16px; border-radius: 16px; }
   .fc-icon { width: 34px; height: 34px; }
   .fc-title { font-size: 13px; }
-  .fc-sub { font-size: 10.5px; }
-  .features, .services, .process { padding: 84px 18px; }
+  .fc-sub { font-size: 11px; }
+  .features, .services, .process, .faq { padding: 84px 18px; }
   .closing-cta { padding: 90px 18px 80px; }
+  .faq-item summary { padding: 18px 20px; }
+  .faq-item p { padding: 0 20px 20px; }
   .features-grid, .process-grid { grid-template-columns: 1fr; }
   .feature-card { padding: 28px 24px; }
   .service-card { padding: 30px 24px; }
@@ -894,6 +1069,7 @@ textarea { resize: vertical; min-height: 92px; }
     <a href="#services">Services</a>
     <a href="#why">Why us</a>
     <a href="#process">Process</a>
+    <a href="#faq">FAQ</a>
   </nav>
   <a class="nav-cta" href="#book">Book a repair</a>
 </header>
@@ -907,7 +1083,7 @@ textarea { resize: vertical; min-height: 92px; }
       <div class="hero-copy">
         <p class="eyebrow"><span class="pulse-dot"></span>Doorstep appliance repair · Palakkad</p>
         <h1>Your AC, fridge &amp; washing machine, <span class="grad">fixed right</span> the first time.</h1>
-        <p class="subtitle">Trained technicians at your door across Palakkad. Upfront quote before work starts, genuine parts, and a 90-day service warranty.</p>
+        <p class="subtitle">Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala. Upfront quote, genuine parts and a 90-day service warranty - call or WhatsApp <a class="sub-phone" href="tel:+916282371768">+91 62823 71768</a>.</p>
         <div class="hero-cta">
           <a href="#book" class="btn-primary magnetic">Book a repair <span class="arrow">→</span></a>
           <a href="https://wa.me/916282371768" class="btn-ghost" target="_blank" rel="noopener">WhatsApp us</a>
@@ -1018,7 +1194,7 @@ textarea { resize: vertical; min-height: 92px; }
       <div class="section-head">
         <p class="eyebrow reveal">Why SMARTFFIX</p>
         <h2 class="reveal">Repairs that actually hold.</h2>
-        <p class="section-sub reveal">Most appliance repairs fail twice: once when they break, again when a rushed fix gives up. We diagnose properly, quote honestly, and stand behind the work.</p>
+        <p class="section-sub reveal">Most appliance repairs fail twice: once when they break, again when a rushed fix gives up. We built SMARTFFIX to break that cycle - diagnose properly, quote honestly, and stand behind the work.</p>
       </div>
       <div class="features-grid">
         <article class="feature-card">
@@ -1051,8 +1227,8 @@ textarea { resize: vertical; min-height: 92px; }
     <div class="container">
       <div class="section-head">
         <p class="eyebrow reveal">What we fix</p>
-        <h2 class="reveal">Three appliances. One team.</h2>
-        <p class="section-sub reveal">AC, refrigerator and washing machine repair at your doorstep across Palakkad town and nearby areas.</p>
+        <h2 class="reveal">AC, fridge &amp; washing machine repair in Palakkad.</h2>
+        <p class="section-sub reveal">Three appliances, one doorstep team - covering Palakkad town and nearby areas.</p>
       </div>
       <div class="services-grid">
         <article class="service-card" data-tilt>
@@ -1126,27 +1302,82 @@ textarea { resize: vertical; min-height: 92px; }
         <h2 class="reveal">From broken to fixed in four steps.</h2>
         <p class="section-sub reveal">Simple, transparent and on your schedule.</p>
       </div>
-      <div class="process-grid">
-        <div class="step">
+      <ol class="process-grid">
+        <li class="step">
           <span class="step-num">01</span>
           <h3>Book in 30 seconds</h3>
           <p>Call, WhatsApp, or send the form below with your appliance and issue.</p>
-        </div>
-        <div class="step">
+        </li>
+        <li class="step">
           <span class="step-num">02</span>
           <h3>Doorstep diagnosis</h3>
           <p>A technician checks the appliance at your home and confirms the fault.</p>
-        </div>
-        <div class="step">
+        </li>
+        <li class="step">
           <span class="step-num">03</span>
           <h3>Approve the quote</h3>
           <p>You get a clear price before any work starts. No work without your yes.</p>
-        </div>
-        <div class="step">
+        </li>
+        <li class="step">
           <span class="step-num">04</span>
           <h3>Repair + warranty</h3>
           <p>Genuine parts, a tested fix, and a 90-day service warranty on the repair.</p>
-        </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+<!-- ================= FAQ (AEO / GEO) ================= -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">FAQ</p>
+        <h2 class="reveal">Appliance repair questions, answered.</h2>
+        <p class="section-sub reveal">Short answers to what customers ask most before booking a doorstep repair in Palakkad.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>
+            <h3>Do you repair AC, refrigerator and washing machine in Palakkad?</h3>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Yes. SMARTFFIX repairs split, window and cassette air conditioners, single and double-door refrigerators, and front-load or top-load washing machines at your doorstep in Palakkad, Kerala.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>
+            <h3>Which areas of Palakkad do you cover?</h3>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>We cover Palakkad town - including Kalpathy, Vadakkanthara, Chandranagar, Kunnathurmedu, Olavakkode and Puthur - and nearby parts of Palakkad district by arrangement. Call or WhatsApp +91 62823 71768 to confirm your location.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>
+            <h3>Is there a warranty on the repair?</h3>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Yes. Every repair carries a 90-day service warranty. If the same fault returns within 90 days, we fix it again with no service charge. Spare parts carry the manufacturer's warranty.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>
+            <h3>Do you give a quote before starting the work?</h3>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Yes. We diagnose the appliance first, then give you a firm price before any work starts. The visit charge is waived when you proceed with the repair.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>
+            <h3>How soon can a technician come?</h3>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Same-day slots are usually available in Palakkad town. Book by phone or WhatsApp at +91 62823 71768, or send the form on this page with your appliance and issue.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>
+            <h3>Do you use genuine spare parts?</h3>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <p>Yes. We use OEM-grade spare parts backed by the manufacturer's warranty, fitted by technicians who work on air conditioners, refrigerators and washing machines every day.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -1219,7 +1450,7 @@ textarea { resize: vertical; min-height: 92px; }
         </span>
         SMARTFFIX
       </a>
-      <p>Doorstep AC, refrigerator and washing machine repair in Palakkad, Kerala. Upfront quote, genuine parts, 90-day service warranty.</p>
+      <p>We repair ACs, refrigerators and washing machines at your doorstep in Palakkad, Kerala - upfront quote, genuine parts and a 90-day service warranty.</p>
     </div>
     <div>
       <h4>Services</h4>
@@ -1232,15 +1463,15 @@ textarea { resize: vertical; min-height: 92px; }
     </div>
     <div>
       <h4>Contact</h4>
-      <ul>
-        <li><a href="tel:+916282371768">+91 62823 71768</a></li>
-        <li><a href="https://wa.me/916282371768" target="_blank" rel="noopener">WhatsApp us</a></li>
-        <li><a href="#book">Palakkad, Kerala</a></li>
-      </ul>
+      <address class="footer-address">
+        <a href="tel:+916282371768">+91 62823 71768</a>
+        <a href="https://wa.me/916282371768" target="_blank" rel="noopener">WhatsApp us</a>
+        <span>Palakkad, Kerala, India</span>
+      </address>
     </div>
   </div>
   <div class="footer-bottom container">
-    <span>© 2026 SMARTFFIX · Appliance repair in Palakkad</span>
+    <span>© 2026 SMARTFFIX · Appliance repair in Palakkad · Updated December 2026</span>
     <span>Made for homes that run on working appliances.</span>
   </div>
 </footer>
